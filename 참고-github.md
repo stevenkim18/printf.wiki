@@ -8,6 +8,16 @@ https://github.com/Caceresenzo/42/tree/master/ft_printf
 
 https://github.com/rchallie/ft_printf
 * 마지막 커밋 19/11/22 1시
-* 마지막 채점 19/11/21 18시
+* 마지막 채점 19/11/21 18시   
+
+https://github.com/AdrianWR/ft_printf   
+* 마지막 커밋 20/3/19
+* 마지막 채점 20/2/13   
+
+https://github.com/nouraellm/ft_printf
+* 마지막 커밋 20/1/21 18시
+* 마지막 채점 20/1/21 17시
+
+
 
 

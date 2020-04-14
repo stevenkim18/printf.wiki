@@ -13,7 +13,6 @@ ft_printf("%3d", 0); --> "__0", return 3
 ft_printf("%2d", 32434); --> "32434", return 5
 ft_printf("%4d", -2331); --> "-2331", return 5
 ft_printf("%7d", -2331); --> "__-2331", return 7
-c
 ~~~
 
 ## width and zero

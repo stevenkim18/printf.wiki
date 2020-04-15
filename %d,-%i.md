@@ -26,3 +26,10 @@ ft_printf("%09d", -1234567); --> "_-1234567", return 9
 ~~~
 ft_printf("%.9d", -1234567); --> "-001234567", return 10
 ~~~
+
+## 경우의 수
+### 변수
+* width
+* precision
+* numlen
+

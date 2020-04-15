@@ -32,4 +32,8 @@ ft_printf("%.9d", -1234567); --> "-001234567", return 10
 * width
 * precision
 * numlen
-
+### 예시
+* precision > numlen, width > precision
+~~~
+ft_printf("%7.4d", 12); --> "___0012", return 7
+~~~
